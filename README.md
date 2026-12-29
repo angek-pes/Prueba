@@ -14,6 +14,9 @@
 
 ## Próximos objetivos
 
-- Aprender Git remoto.
-- Aprender a resolver conflictos.
-- Dominar Java y Spring Boot.
+* Aprender Git remoto.
+* Aprender a resolver conflictos.
+* Dominar Java y Spring Boot.
+
+Mi lenguaje principal es Java
+
