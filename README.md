@@ -1,7 +1,14 @@
-# Mi ruta Backend Java
+# \## Mi progreso
 
-Estoy aprendiendo Git y GitHub.
+# 
 
-## Objetivo
-Aprender control de versiones y desarrollar proyectos
-con Java y Spring Boot.
+# \- \[x] Instalar Git.
+
+# \- \[x] Crear mi primer repositorio.
+
+# \- \[x] Realizar mi primer commit.
+
+# \- \[x] Subir mi repositorio a GitHub.
+
+# \- \[ ] Aprender a trabajar con ramas.
+
