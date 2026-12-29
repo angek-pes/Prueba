@@ -18,5 +18,5 @@
 * Aprender a resolver conflictos.
 * Dominar Java y Spring Boot.
 
-Mi Lenguaje principal es Pythons
+Mi lenguaje principal es Java y también quiero aprender Python.
 
