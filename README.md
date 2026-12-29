@@ -12,3 +12,8 @@
 
 # \- \[ ] Aprender a trabajar con ramas.
 
+## Próximos objetivos
+
+- Aprender Git remoto.
+- Aprender a resolver conflictos.
+- Dominar Java y Spring Boot.
