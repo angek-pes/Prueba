@@ -8,12 +8,15 @@
 
 # \- \[x] Realizar mi primer commit.
 
-# \- \[x] Subir mi repositorio a GitHub.
+# \- \[x] Subirs mi repositorio a GitHub.
 
 # \- \[ ] Aprender a trabajar con ramas.
 
 ## Próximos objetivos
 
-- Aprender Git remoto.
-- Aprender a resolver conflictos.
-- Dominar Java y Spring Boot.
+* Aprender Git remoto.
+* Aprender a resolver conflictos.
+* Dominar Java y Spring Boot.
+
+Mi Lenguaje principal es Pythons
+
